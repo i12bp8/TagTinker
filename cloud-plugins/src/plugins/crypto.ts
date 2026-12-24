@@ -13,6 +13,7 @@ import { Plugin, AccentMode } from "../plugin";
 const COIN_MAP: Record<string, string> = {
   BTC: "bitcoin", ETH: "ethereum", SOL: "solana", XRP: "ripple",
   DOGE: "dogecoin", ADA: "cardano", BNB: "binancecoin", LINK: "chainlink",
+  XNO: "nano",
 };
 const RANGE_DAYS: Record<string, number> = { "24H": 1, "7D": 7, "30D": 30 };
 /* The Canvas now ships €/£/¥ glyphs in FONT_EXTRA so we can render them
